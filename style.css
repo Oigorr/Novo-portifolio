@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    color: white !important;
+}
+
+body {
+    background-color: #000;
+}
+
+/* ===========================
+NAVBAR
+   =========================== */
+
+.navbar {
+    background-color: #000;
+    transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Navbar aberta */
+.navbar.nav-open {
+    background-color: #6f2dbd;
+    box-shadow: 0 10px 30px rgba(111, 45, 189, 0.6);
+    border-radius: 0px 0px 10px 10px;
+}
+
+/* Logo */
+#logo {
+    width: 60px;
+}
+
+/* ===========================
+BOTÃO HAMBÚRGUER → X
+   =========================== */
+
+.navbar-toggler {
+    border: none;
+    background: transparent;
+    box-shadow: none;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.navbar-toggler-icon {
+    background-image: none;
+    width: 26px;
+    height: 2px;
+    background-color: white;
+    position: relative;
+    transition: background 0.3s ease;
+}
+
+.navbar-toggler-icon::before,
+.navbar-toggler-icon::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 26px;
+    height: 2px;
+    background-color: white;
+    transition: transform 0.3s ease, top 0.3s ease;
+}
+
+.navbar-toggler-icon::before {
+    top: -8px;
+}
+
+.navbar-toggler-icon::after {
+    top: 8px;
+}
+
+.navbar-toggler:not(.collapsed) .navbar-toggler-icon {
+    background-color: transparent;
+}
+
+.navbar-toggler:not(.collapsed) .navbar-toggler-icon::before {
+    top: 0;
+    transform: rotate(45deg);
+}
+
+.navbar-toggler:not(.collapsed) .navbar-toggler-icon::after {
+    top: 0;
+    transform: rotate(-45deg);
+}
+
+/* ===========================
+CONTEÚDO
+   =========================== */
+
+
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#name {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 10vw;
+}
+
+#aboutme {
+    font-size: 7vw;
+    text-align: center;
+    margin-top: 10%;
+}
+
+
+.container-photo {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+#photo {
+    width: 60%;
+    border-radius: 10px;
+}
+
+#subtitle {
+    text-align: center;
+    font-size: 4vw;
+}
+
+#sobre_mim {
+    margin: 40px;
+    text-align: justify;
+    font-size: 3.5vw;
+}
+
+/* Ícones */
+.bi {
+    margin-right: 8px;
+    font-size: 1.2rem;
+}
+
+@media (min-width: 768px) {
+    #name {
+        font-size: 6vw;
+    }
+
+    #photo {
+        width: 50%;
+    }
+
+    #subtitle {
+        text-align: center;
+        font-size: 3vw;
+    }
+
+    #sobre_mim {
+        margin: 60px;
+        font-size: 2.8vw;
+    }
+
+
+    #aboutme {
+        font-size: 4.5vw;
+    }
+
+}
+
+@media (min-width: 992px) {
+
+
+
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <!-- Seu CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav id="navbar" class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid">
+            <img id="logo" src="icon/logo igor sem fundo branco.png" alt="Logo">
+
+            <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link active" href="#">
+                        <i class="bi bi-file-earmark-text"></i> Currículo
+                    </a>
+                    <a class="nav-link" href="#">
+                        <i class="bi bi-linkedin"></i> LinkedIn
+                    </a>
+                    <a class="nav-link" href="#">
+                        <i class="bi bi-whatsapp"></i> WhatsApp
+                    </a>
+                    <a class="nav-link" href="#">
+                        <i class="bi bi-github"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    
+    <h1 id="name">IGOR <br> PERIN</h1>
+    
+    <div class="container-photo">
+        <img src="Foto Portifolio.jpeg" id="photo">
+    </div>
+
+    <p id="subtitle">Desenvolvedor <br> Full Stack</p>
+
+    <div id="title_apresentation">
+        <h1 id="aboutme">SOBRE MIM</h1>
+    </div>
+
+    <div id="sobre_mim">
+        <p>
+            Olá meu nome é Igor Perin, eu tenho 21 anos e experiência em suporte técnico e manutenção de computadores,
+            atuando na análise, diagnóstico
+            e resolução de problemas. Possuo conhecimentos em Banco de Dados MySQL, Desenvolvimento Full Stack e React
+            Native, além de facilidade com ferramentas digitais e novas tecnologias.
+
+            Sou motivado pelo aprendizado contínuo e pela evolução profissional. Gosto de trabalhar com desafios,
+            resolver problemas e entregar soluções eficientes. Busco oportunidades para crescer na área de tecnologia,
+            contribuir com equipes e participar de projetos que agreguem impacto e inovação.
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JS da Navbar -->
+    <script>
+        const navbar = document.getElementById("navbar");
+        const collapse = document.getElementById("navbarNavAltMarkup");
+
+        collapse.addEventListener("show.bs.collapse", () => {
+            navbar.classList.add("nav-open");
+        });
+
+        collapse.addEventListener("hide.bs.collapse", () => {
+            navbar.classList.remove("nav-open");
+        });
+    </script>
+
+</body>
+
+</html>
